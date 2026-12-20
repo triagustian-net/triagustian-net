@@ -11,7 +11,9 @@
 
 ## 👨‍💻 Tentang Saya
 
-Saya developer asal Indonesia yang membangun dan mengelola beberapa produk digital: sistem voucher WiFi hotspot, marketplace produk digital, dan tools pembayaran/jaringan. Fokus saya: sistem yang ringan, praktis, dan benar-benar dipakai orang.
+IT Enthusiast | Network & System Administrator | Digital Developer
+
+Berpengalaman dalam membangun dan mengelola infrastruktur IT, jaringan komputer, server, serta mengembangkan aplikasi dan layanan digital. Saya menggabungkan kemampuan teknis jaringan dan pengembangan sistem untuk menciptakan solusi teknologi yang praktis, efisien, dan berkelanjutan.
 
 ## 🚀 Yang Sedang Saya Kerjakan
 
